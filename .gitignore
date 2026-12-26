@@ -1,0 +1,10 @@
+# Intermediate MSVC build artifacts
+build/*.obj
+build/*.lib
+build/*.exp
+build/*.pdb
+build/*.ilk
+*.obj
+*.pdb
+*.ilk
+.vs/
